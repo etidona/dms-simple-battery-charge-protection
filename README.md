@@ -22,7 +22,7 @@ No percentages, no settings: just ON and OFF, the same on every laptop.
 
 ## Requirements
 
-- DankMaterialShell, with its polkit agent running
+- DankMaterialShell 2.0 or later, with its polkit agent running
 - `pkexec` (polkit)
 - A kernel driver that exposes `charge_control_end_threshold` for your battery. Check with:
 
