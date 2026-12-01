@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -156,7 +157,7 @@ udevadm settle`
         implicitWidth: root.iconSize
         implicitHeight: root.iconSize
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: root.iconName
             size: root.iconSize
